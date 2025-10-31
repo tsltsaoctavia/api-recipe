@@ -1,0 +1,754 @@
+{
+  "resep_makanan_indonesia": [
+    {
+      "id": 1,
+      "nama": "Rendang Daging Sapi",
+      "asal_daerah": "Padang",
+      "deskripsi": "Masakan daging bercita rasa kaya dari rempah-rempah yang dimasak dengan santan hingga kering. Salah satu makanan terenak di dunia.",
+      "url_gambar": "https://i.ibb.co.com/PscrDRdn/rendang.jpg",
+      "tag_makanan": ["Daging", "Pedas", "Lauk Utama", "Minangkabau"],
+      "porsi": "8-10 orang",
+      "waktu_memasak": "4-5 jam",
+      "bahan": [
+        "1 kg daging sapi, potong sesuai selera",
+        "2 liter santan kental dari 2 butir kelapa",
+        "Bumbu Halus:",
+        "12 butir bawang merah",
+        "6 siung bawang putih",
+        "150 gr cabai merah keriting",
+        "2 cm jahe",
+        "3 cm lengkuas",
+        "2 cm kunyit",
+        "3 butir kemiri",
+        "1 sdt ketumbar",
+        "Bumbu Pelengkap:",
+        "2 batang serai, memarkan",
+        "5 lembar daun jeruk",
+        "3 lembar daun salam",
+        "1 lembar daun kunyit, simpulkan (jika ada)",
+        "Garam dan gula secukupnya"
+      ],
+      "langkah_memasak": [
+        "Haluskan semua bumbu halus.",
+        "Campurkan santan, bumbu halus, dan bumbu pelengkap (serai, daun jeruk, daun salam, daun kunyit) dalam wajan besar.",
+        "Masak di atas api sedang sambil terus diaduk hingga santan mendidih dan mengental.",
+        "Masukkan potongan daging sapi, kecilkan api.",
+        "Masak terus sambil sesekali diaduk agar santan tidak pecah dan bumbu meresap sempurna. Proses ini memakan waktu 4-5 jam hingga santan mengering dan menjadi rendang yang pekat."
+      ]
+    },
+    {
+      "id": 2,
+      "nama": "Nasi Goreng Kampung",
+      "asal_daerah": "Jakarta",
+      "deskripsi": "Nasi yang digoreng dengan bumbu sederhana, seringkali menggunakan kecap manis, telur, dan irisan sayuran.",
+      "url_gambar": "https://i.ibb.co.com/PZpdrF1r/nasi-goreng.jpg",
+      "tag_makanan": ["Nasi", "Sarapan", "Cepat Saji", "Goreng"],
+      "porsi": "2 orang",
+      "waktu_memasak": "15 menit",
+      "bahan": [
+        "2 porsi nasi putih dingin",
+        "2 butir telur, orak-arik",
+        "5 buah bakso/sosis, iris (opsional)",
+        "1 sdm kecap manis",
+        "Garam dan merica secukupnya",
+        "Bumbu Halus:",
+        "3 siung bawang merah",
+        "2 siung bawang putih",
+        "2 buah cabai rawit merah (sesuai selera)"
+      ],
+      "langkah_memasak": [
+        "Haluskan bumbu halus.",
+        "Panaskan sedikit minyak, tumis bumbu halus hingga harum.",
+        "Masukkan bakso/sosis, masak sebentar.",
+        "Masukkan nasi, aduk rata.",
+        "Tambahkan kecap manis, garam, dan merica. Aduk hingga nasi berwarna merata.",
+        "Masukkan telur orak-arik, aduk sebentar. Koreksi rasa dan sajikan."
+      ]
+    },
+    {
+      "id": 3,
+      "nama": "Soto Ayam Lamongan",
+      "asal_daerah": "Lamongan",
+      "deskripsi": "Sup ayam berkuah kaldu kuning kaya rempah, disajikan dengan soun, tauge, dan taburan bawang goreng serta koya.",
+      "url_gambar": "https://i.ibb.co.com/m5cWqW3x/soto-lamongan.jpg",
+      "tag_makanan": ["Sup", "Ayam", "Berkuah", "Jawa Timur"],
+      "porsi": "4-5 orang",
+      "waktu_memasak": "1 jam",
+      "bahan": [
+        "500 gr daging ayam",
+        "2 liter air",
+        "Bumbu Halus:",
+        "8 butir bawang merah",
+        "4 siung bawang putih",
+        "3 cm kunyit bakar",
+        "2 cm jahe",
+        "1 sdt ketumbar",
+        "Bumbu Pelengkap:",
+        "2 lembar daun salam",
+        "3 lembar daun jeruk",
+        "2 batang serai, memarkan",
+        "Garam, gula, dan merica secukupnya",
+        "Pelengkap:",
+        "Koya, soun, tauge, telur rebus, irisan seledri dan daun bawang, bawang goreng, jeruk nipis"
+      ],
+      "langkah_memasak": [
+        "Rebus ayam hingga matang. Angkat ayam, suwir-suwir. Sisakan air rebusan sebagai kaldu.",
+        "Tumis bumbu halus bersama daun salam, daun jeruk, dan serai hingga harum.",
+        "Masukkan tumisan bumbu ke dalam kaldu. Masak hingga mendidih.",
+        "Bumbui dengan garam, gula, dan merica. Koreksi rasa.",
+        "Sajikan soto dengan menata soun, tauge, suwiran ayam, dan pelengkap lainnya. Siram dengan kuah panas. Taburi koya."
+      ]
+    },
+    {
+      "id": 4,
+      "nama": "Gado-Gado",
+      "asal_daerah": "Jakarta",
+      "deskripsi": "Salad sayuran rebus khas Indonesia yang disiram dengan saus kacang kental dan disajikan dengan kerupuk serta bawang goreng.",
+      "url_gambar": "https://i.ibb.co.com/tTWSQBLq/gado-gado.jpg",
+      "tag_makanan": ["Vegetarian", "Saos Kacang", "Sayuran", "Betawi"],
+      "porsi": "3-4 orang",
+      "waktu_memasak": "40 menit",
+      "bahan": [
+        "Sayuran (kentang, kacang panjang, tauge, kol, kangkung) rebus",
+        "Tahu dan tempe goreng",
+        "Telur rebus",
+        "Lontong/nasi",
+        "Saus Kacang:",
+        "250 gr kacang tanah goreng",
+        "3 siung bawang putih",
+        "2-3 buah cabai rawit (sesuai selera)",
+        "100 gr gula merah",
+        "1 sdm air asam jawa",
+        "Garam secukupnya",
+        "Air hangat"
+      ],
+      "langkah_memasak": [
+        "Haluskan kacang tanah, bawang putih, cabai, gula merah, air asam jawa, dan garam. Tambahkan air hangat hingga mencapai kekentalan saus yang diinginkan.",
+        "Rebus semua sayuran dan potong tahu/tempe.",
+        "Tata sayuran rebus, tahu, tempe, dan telur rebus di atas piring.",
+        "Siram dengan saus kacang.",
+        "Sajikan bersama lontong/nasi, kerupuk, dan taburan bawang goreng."
+      ]
+    },
+    {
+      "id": 5,
+      "nama": "Sate Ayam Madura",
+      "asal_daerah": "Madura",
+      "deskripsi": "Potongan daging ayam yang ditusuk, dibakar, dan disajikan dengan bumbu kacang khas dan irisan bawang merah.",
+      "url_gambar": "https://i.ibb.co.com/Fb7hvFfT/sate.jpg",
+      "tag_makanan": ["Ayam", "Bakaran", "Lauk Utama", "Saos Kacang"],
+      "porsi": "4 orang (20 tusuk)",
+      "waktu_memasak": "1 jam 30 menit",
+      "bahan": [
+        "500 gr dada/paha ayam, potong dadu",
+        "Tusuk sate",
+        "Bumbu Olesan:",
+        "3 sdm kecap manis",
+        "2 sdm minyak goreng",
+        "Bumbu Kacang:",
+        "250 gr kacang tanah goreng",
+        "4 siung bawang putih",
+        "3 buah cabai merah keriting (opsional)",
+        "Gula merah, garam secukupnya",
+        "Air hangat, sedikit minyak",
+        "Pelengkap:",
+        "Irisan bawang merah, jeruk limau, lontong/nasi"
+      ],
+      "langkah_memasak": [
+        "Haluskan bahan bumbu kacang hingga lembut. Masak sebentar dengan sedikit minyak hingga agak mengental.",
+        "Campurkan potongan ayam dengan sedikit bumbu kacang dan kecap manis. Diamkan 30 menit (marinasi).",
+        "Tusuk-tusuk ayam, kemudian bakar di atas bara api/panggangan sambil diolesi bumbu olesan hingga matang.",
+        "Sajikan sate dengan siraman bumbu kacang, irisan bawang merah, dan perasan jeruk limau."
+      ]
+    },
+    {
+      "id": 6,
+      "nama": "Pempek Kapal Selam",
+      "asal_daerah": "Palembang",
+      "deskripsi": "Makanan berbahan dasar ikan yang diisi telur, direbus, dan digoreng, disajikan dengan kuah cuka hitam pedas manis.",
+      "url_gambar": "https://i.ibb.co.com/dw427s8X/pempek.jpg",
+      "tag_makanan": ["Ikan", "Gorengan", "Camilan", "Kuah Cuka"],
+      "porsi": "5 orang (5-7 buah)",
+      "waktu_memasak": "1 jam",
+      "bahan": [
+        "500 gr daging ikan tenggiri giling",
+        "250 gr tepung sagu/tapioka",
+        "1 butir telur (adonan)",
+        "Air dan garam secukupnya",
+        "Isian:",
+        "5 butir telur bebek/ayam, kocok lepas (untuk isian kapal selam)",
+        "Kuah Cuko:",
+        "250 gr gula merah",
+        "50 gr asam jawa",
+        "5 siung bawang putih, haluskan",
+        "10 buah cabai rawit, haluskan",
+        "Garam dan air secukupnya"
+      ],
+      "langkah_memasak": [
+        "Campur ikan giling, telur, garam, dan air. Aduk rata. Masukkan tepung sagu sedikit demi sedikit, uleni hingga kalis (jangan terlalu lama).",
+        "Bentuk adonan menjadi mangkuk kecil, isi dengan telur kocok, tutup rapat.",
+        "Rebus pempek dalam air mendidih hingga mengapung dan matang. Angkat, tiriskan. Goreng sebentar sebelum disajikan.",
+        "Untuk Cuko: Rebus semua bahan cuko hingga gula larut dan kuah mengental. Saring.",
+        "Sajikan pempek dengan irisan timun dan siraman cuko."
+      ]
+    },
+    {
+      "id": 7,
+      "nama": "Rawon",
+      "asal_daerah": "Surabaya",
+      "deskripsi": "Sup daging sapi dengan kuah berwarna hitam yang unik dari bumbu khas yaitu kluwek, disajikan dengan tauge pendek.",
+      "url_gambar": "https://i.ibb.co.com/Y7Rjp4Ns/rawon.jpg",
+      "tag_makanan": ["Daging", "Sup", "Berkuah", "Kluwek"],
+      "porsi": "4-5 orang",
+      "waktu_memasak": "2 jam",
+      "bahan": [
+        "500 gr daging sapi (sandung lamur/iga), potong dadu",
+        "2 liter air",
+        "Bumbu Halus:",
+        "6 butir bawang merah",
+        "4 siung bawang putih",
+        "3 buah kluwek, ambil isinya dan rendam air panas",
+        "3 cm kunyit",
+        "2 cm jahe",
+        "1 sdt ketumbar",
+        "Bumbu Pelengkap:",
+        "2 lembar daun salam",
+        "3 lembar daun jeruk",
+        "1 batang serai, memarkan",
+        "Garam dan gula secukupnya",
+        "Pelengkap:",
+        "Tauge pendek, telur asin, sambal, kerupuk udang"
+      ],
+      "langkah_memasak": [
+        "Rebus daging hingga empuk. Sisihkan air kaldu.",
+        "Haluskan bumbu halus, tumis hingga harum. Masukkan bumbu pelengkap.",
+        "Masukkan tumisan bumbu ke dalam air kaldu. Masak hingga mendidih.",
+        "Masukkan daging yang sudah direbus. Kecilkan api, masak hingga bumbu meresap dan kuah menghitam pekat. Koreksi rasa.",
+        "Sajikan rawon dengan tauge pendek dan pelengkap lainnya."
+      ]
+    },
+    {
+      "id": 8,
+      "nama": "Pepes Ikan Mas",
+      "asal_daerah": "Bandung",
+      "deskripsi": "Ikan yang dibumbui dengan rempah-rempah, dibungkus daun pisang, lalu dikukus atau dibakar. Memiliki aroma khas yang kuat.",
+      "url_gambar": "https://i.ibb.co.com/pv42zKKy/pepes-ikan.jpg",
+      "tag_makanan": ["Ikan", "Kukus", "Lauk Utama", "Sunda"],
+      "porsi": "2-3 orang",
+      "waktu_memasak": "1 jam 15 menit",
+      "bahan": [
+        "2 ekor ikan mas",
+        "Daun pisang untuk membungkus",
+        "Bumbu Halus:",
+        "8 butir bawang merah",
+        "4 siung bawang putih",
+        "3 cm kunyit",
+        "2 cm jahe",
+        "5 buah cabai merah (sesuai selera)",
+        "Bumbu Pelengkap:",
+        "Daun kemangi, irisan tomat, irisan cabai rawit utuh, 2 lembar daun salam",
+        "Garam, gula secukupnya"
+      ],
+      "langkah_memasak": [
+        "Lumuri ikan dengan air jeruk nipis. Diamkan sebentar, bilas.",
+        "Haluskan bumbu halus. Campurkan dengan bumbu pelengkap dan garam/gula. Aduk rata.",
+        "Lumuri ikan dengan bumbu. Ambil daun pisang, letakkan daun salam, ikan yang sudah dibumbui, dan tutup dengan bumbu lagi. Semat dengan lidi.",
+        "Kukus hingga matang (sekitar 30-45 menit).",
+        "Setelah dikukus, bakar sebentar di atas bara api/panggangan hingga harum."
+      ]
+    },
+    {
+      "id": 9,
+      "nama": "Ayam Betutu",
+      "asal_daerah": "Gianyar",
+      "deskripsi": "Ayam utuh yang diisi dengan bumbu base genep (bumbu khas Bali) yang kaya rempah, kemudian dipanggang atau dikukus hingga empuk.",
+      "url_gambar": "https://i.ibb.co.com/TqDXLjQy/ayam-betutu.jpg",
+      "tag_makanan": ["Ayam", "Pedas", "Panggang", "Bali"],
+      "porsi": "4-6 orang",
+      "waktu_memasak": "5-8 jam (tergantung metode)",
+      "bahan": [
+        "1 ekor ayam utuh",
+        "Bumbu Base Genep (Bumbu Halus Khas Bali):",
+        "10 siung bawang merah",
+        "5 siung bawang putih",
+        "10 buah cabai rawit",
+        "5 cm kencur",
+        "5 cm jahe",
+        "5 cm kunyit",
+        "5 cm lengkuas",
+        "2 sdt ketumbar",
+        "1 sdt terasi",
+        "Garam dan gula secukupnya",
+        "Bumbu Pelengkap:",
+        "2 batang serai, memarkan",
+        "4 lembar daun jeruk"
+      ],
+      "langkah_memasak": [
+        "Haluskan semua bahan bumbu base genep.",
+        "Tumis bumbu hingga harum, masukkan serai dan daun jeruk.",
+        "Lumuri seluruh bagian luar dan dalam ayam dengan bumbu.",
+        "Bungkus ayam rapat-rapat dengan daun pisang dan aluminium foil (tradisional: dibungkus pelepah pinang).",
+        "Kukus/Panggang ayam hingga sangat empuk (bisa memakan waktu 5-8 jam).",
+        "Sajikan ayam dengan sisa bumbu."
+      ]
+    },
+    {
+      "id": 10,
+      "nama": "Lumpia Semarang",
+      "asal_daerah": "Semarang",
+      "deskripsi": "Gorengan renyah berisi rebung, telur, dan udang/ayam, disajikan dengan saus kental manis.",
+      "url_gambar": "https://i.ibb.co.com/fzn29ZQ8/lumpia.jpg",
+      "tag_makanan": ["Gorengan", "Camilan", "Sayuran", "Jawa Tengah"],
+      "porsi": "15 buah",
+      "waktu_memasak": "1 jam",
+      "bahan": [
+        "15 lembar kulit lumpia",
+        "Isian:",
+        "200 gr rebung, iris tipis, rebus, tiriskan",
+        "100 gr udang/ayam cincang",
+        "2 butir telur, orak-arik",
+        "Bumbu Isian:",
+        "3 siung bawang putih, haluskan",
+        "Garam, gula, dan merica secukupnya",
+        "Saus:",
+        "Gula merah, air, sedikit tepung maizena, sedikit air asam jawa"
+      ],
+      "langkah_memasak": [
+        "Tumis bawang putih hingga harum, masukkan udang/ayam cincang. Masak hingga berubah warna.",
+        "Masukkan rebung dan telur orak-arik. Bumbui dengan garam, gula, dan merica. Masak hingga matang dan kering. Koreksi rasa.",
+        "Ambil selembar kulit lumpia, isi dengan adonan isian, lipat dan gulung.",
+        "Goreng lumpia hingga kuning kecoklatan.",
+        "Untuk Saus: Campurkan gula merah, air, dan asam jawa. Masak hingga mendidih. Kentalkan dengan larutan maizena. Saring.",
+        "Sajikan lumpia dengan saus dan acar timun."
+      ]
+    },
+    {
+      "id": 11,
+      "nama": "Gulai Kambing",
+      "asal_daerah": "Solo",
+      "deskripsi": "Masakan berkuah kaya rempah yang terbuat dari daging kambing yang dimasak dalam santan.",
+      "url_gambar": "https://i.ibb.co.com/JwtZSgPV/gulai-kambing.jpg",
+      "tag_makanan": ["Daging", "Berkuah", "Lauk Utama", "Rempah"],
+      "porsi": "4-5 orang",
+      "waktu_memasak": "1 jam 45 menit",
+      "bahan": [
+        "500 gr daging kambing/iga kambing",
+        "1 liter santan sedang",
+        "Bumbu Halus:",
+        "8 butir bawang merah",
+        "4 siung bawang putih",
+        "4 cm kunyit",
+        "3 cm jahe",
+        "1/2 sdt jintan",
+        "1 sdt ketumbar",
+        "Bumbu Pelengkap:",
+        "1 batang serai, memarkan",
+        "2 lembar daun salam",
+        "4 lembar daun jeruk",
+        "2 cm lengkuas, memarkan",
+        "Garam, gula merah secukupnya"
+      ],
+      "langkah_memasak": [
+        "Rebus daging kambing hingga empuk, buang air rebusan pertama. Tiriskan.",
+        "Tumis bumbu halus bersama bumbu pelengkap hingga harum.",
+        "Masukkan daging kambing, aduk rata hingga bumbu meresap.",
+        "Tuangkan santan, masak dengan api kecil sambil terus diaduk hingga santan mendidih dan kuah mengental serta bumbu meresap sempurna.",
+        "Koreksi rasa dan sajikan hangat."
+      ]
+    },
+    {
+      "id": 12,
+      "nama": "Sayur Lodeh",
+      "asal_daerah": "Yogyakarta",
+      "deskripsi": "Sayur berkuah santan yang berisi aneka macam sayuran seperti labu siam, terong, kacang panjang, dan tempe.",
+      "url_gambar": "https://i.ibb.co.com/5hnPrhHm/sayur-lodeh.jpg",
+      "tag_makanan": ["Sayuran", "Berkuah", "Santan", "Jawa"],
+      "porsi": "4-6 orang",
+      "waktu_memasak": "45 menit",
+      "bahan": [
+        "1 buah labu siam, potong dadu",
+        "1/2 papan tempe, potong dadu",
+        "5 lonjor kacang panjang, potong",
+        "1 buah terong ungu, potong",
+        "750 ml santan sedang",
+        "Bumbu Halus:",
+        "5 butir bawang merah",
+        "2 siung bawang putih",
+        "2 cm kencur",
+        "1/2 sdt terasi",
+        "Bumbu Pelengkap:",
+        "2 lembar daun salam",
+        "1 cm lengkuas, memarkan",
+        "Garam, gula pasir secukupnya"
+      ],
+      "langkah_memasak": [
+        "Didihkan santan. Masukkan bumbu halus, daun salam, dan lengkuas.",
+        "Masukkan sayuran yang keras terlebih dahulu (labu siam, tempe), masak hingga setengah matang.",
+        "Masukkan sayuran lain (kacang panjang, terong).",
+        "Bumbui dengan garam dan gula. Masak hingga semua sayuran matang dan kuah meresap. Koreksi rasa."
+      ]
+    },
+    {
+      "id": 13,
+      "nama": "Nasi Liwet",
+      "asal_daerah": "Solo",
+      "deskripsi": "Nasi yang dimasak dengan santan dan rempah (serai, daun salam) hingga gurih, disajikan dengan lauk pauk seperti opor ayam, sayur labu siam, dan areh.",
+      "url_gambar": "https://i.ibb.co.com/prL84xd9/nasi-liwet.jpg",
+      "tag_makanan": ["Nasi", "Lauk Utama", "Santan", "Jawa Tengah"],
+      "porsi": "4-5 orang",
+      "waktu_memasak": "1 jam",
+      "bahan": [
+        "500 gr beras",
+        "750 ml santan (sesuai takaran beras)",
+        "2 lembar daun salam",
+        "1 batang serai, memarkan",
+        "2 siung bawang putih, iris tipis",
+        "Garam secukupnya",
+        "Lauk Pelengkap:",
+        "Opor ayam suwir, sayur labu siam, areh (santan kental rebus)"
+      ],
+      "langkah_memasak": [
+        "Cuci beras hingga bersih.",
+        "Masukkan beras, santan, daun salam, serai, bawang putih iris, dan garam ke dalam panci/rice cooker.",
+        "Masak hingga matang seperti memasak nasi biasa (atau hingga air terserap jika menggunakan panci).",
+        "Sajikan nasi liwet hangat dengan lauk pelengkapnya."
+      ]
+    },
+    {
+      "id": 14,
+      "nama": "Coto Makassar",
+      "asal_daerah": "Makassar",
+      "deskripsi": "Sup daging sapi yang terbuat dari jeroan dan daging sapi, dimasak dalam kuah kental berempah dengan bumbu kacang dan air tajin (air cucian beras).",
+      "url_gambar": "https://i.ibb.co.com/27H1ZPjd/coto.jpg",
+      "tag_makanan": ["Daging", "Sup", "Berkuah", "Jeroan"],
+      "porsi": "4-5 orang",
+      "waktu_memasak": "2 jam 30 menit",
+      "bahan": [
+        "500 gr daging sapi/jeroan sapi (babat, paru)",
+        "1,5 liter air cucian beras (air tajin)",
+        "Bumbu Halus:",
+        "8 butir bawang merah",
+        "4 siung bawang putih",
+        "1 sdm kacang tanah goreng",
+        "1 sdt ketumbar sangrai",
+        "Bumbu Pelengkap:",
+        "1 batang serai, memarkan",
+        "1 ruas jahe, memarkan",
+        "Garam secukupnya",
+        "Pelengkap:",
+        "Bawang goreng, daun bawang, sambal tauco"
+      ],
+      "langkah_memasak": [
+        "Rebus daging/jeroan hingga empuk. Potong-potong. Sisihkan air rebusan (air tajin).",
+        "Haluskan bumbu, tumis hingga harum. Masukkan serai dan jahe.",
+        "Masukkan tumisan bumbu ke dalam air tajin. Masukkan daging/jeroan. Masak hingga mendidih dan kuah kental beraroma.",
+        "Koreksi rasa. Sajikan dengan ketupat, bawang goreng, dan sambal tauco."
+      ]
+    },
+    {
+      "id": 15,
+      "nama": "Bakso Sapi",
+      "asal_daerah": "Malang",
+      "deskripsi": "Bola daging kenyal yang terbuat dari campuran daging sapi giling dan tepung tapioka, disajikan dalam kuah kaldu sapi dengan mie, bihun, dan sayuran.",
+      "url_gambar": "https://i.ibb.co.com/zhHfgh0M/bakso.jpg",
+      "tag_makanan": ["Daging", "Sup", "Berkuah", "Mie"],
+      "porsi": "4 orang",
+      "waktu_memasak": "45 menit",
+      "bahan": [
+        "500 gr bakso sapi siap pakai",
+        "1 liter kaldu tulang sapi",
+        "Mie kuning dan bihun, rebus",
+        "Sawi hijau, rebus",
+        "Bumbu Kuah:",
+        "4 siung bawang putih, goreng lalu haluskan",
+        "1/2 sdt merica",
+        "Garam secukupnya",
+        "Tulang sapi untuk kaldu (opsional)",
+        "Pelengkap:",
+        "Bawang goreng, daun bawang/seledri iris, sambal, kecap"
+      ],
+      "langkah_memasak": [
+        "Rebus tulang sapi (jika menggunakan) untuk membuat kaldu.",
+        "Masukkan bakso ke dalam kuah kaldu, masak hingga matang.",
+        "Bumbui kuah dengan bawang putih halus, merica, dan garam. Koreksi rasa.",
+        "Tata mie, bihun, dan sawi di mangkuk. Siram dengan kuah dan bakso panas.",
+        "Taburi dengan bawang goreng dan irisan daun bawang/seledri."
+      ]
+    },
+    {
+      "id": 16,
+      "nama": "Ketoprak",
+      "asal_daerah": "Jakarta",
+      "deskripsi": "Makanan jalanan berupa ketupat/lontong, bihun, tauge, tahu goreng, dan kerupuk yang disiram dengan saus kacang pedas manis.",
+      "url_gambar": "https://i.ibb.co.com/m52KncxJ/ketoprak.jpg",
+      "tag_makanan": ["Vegetarian", "Saos Kacang", "Cepat Saji", "Betawi"],
+      "porsi": "2-3 orang",
+      "waktu_memasak": "30 menit",
+      "bahan": [
+        "Ketupat/lontong",
+        "Bihun, rebus",
+        "Tauge, rebus",
+        "Tahu goreng",
+        "Saos Kacang:",
+        "150 gr kacang tanah goreng",
+        "3 siung bawang putih",
+        "3 buah cabai rawit (sesuai selera)",
+        "1 sdm gula merah sisir",
+        "Air asam jawa, garam, air matang secukupnya",
+        "Pelengkap:",
+        "Kerupuk, bawang goreng"
+      ],
+      "langkah_memasak": [
+        "Haluskan kacang tanah, bawang putih, cabai, gula merah, air asam jawa, dan garam. Tambahkan air matang hingga kekentalan saus yang diinginkan.",
+        "Potong ketupat/lontong, tata bihun, tauge, dan tahu goreng di piring.",
+        "Siram dengan saus kacang.",
+        "Taburi dengan bawang goreng dan sajikan dengan kerupuk."
+      ]
+    },
+    {
+      "id": 17,
+      "nama": "Mie Aceh",
+      "asal_daerah": "Banda Aceh",
+      "deskripsi": "Mie tebal dengan bumbu rempah yang kuat, disajikan dengan daging sapi/udang/kepiting dan kuah kari kental, bisa disajikan basah, goreng, atau rebus.",
+      "url_gambar": "https://i.ibb.co.com/wFrvjnqv/mie-aceh.jpg",
+      "tag_makanan": ["Mie", "Pedas", "Rempah", "Seafood"],
+      "porsi": "2-3 orang",
+      "waktu_memasak": "40 menit",
+      "bahan": [
+        "200 gr mie basah/mie telur",
+        "150 gr daging sapi/udang",
+        "Kubis dan tauge secukupnya",
+        "1 sdm kecap manis",
+        "Bumbu Halus (Khas Mie Aceh):",
+        "8 butir bawang merah",
+        "5 siung bawang putih",
+        "5 buah cabai merah keriting",
+        "1/2 sdt jintan",
+        "1 sdt ketumbar",
+        "2 cm kunyit",
+        "Bumbu Pelengkap:",
+        "1 lembar daun salam, 1 batang serai"
+      ],
+      "langkah_memasak": [
+        "Tumis bumbu halus, daun salam, dan serai hingga harum.",
+        "Masukkan daging/udang, masak hingga berubah warna.",
+        "Tambahkan sedikit air (untuk mie basah/rebus).",
+        "Masukkan mie, kubis, dan tauge. Tambahkan kecap manis, garam, dan gula. Aduk rata.",
+        "Masak hingga matang dan bumbu meresap. Sajikan dengan acar bawang merah."
+      ]
+    },
+    {
+      "id": 18,
+      "nama": "Bika Ambon",
+      "asal_daerah": "Medan",
+      "deskripsi": "Kue tradisional Indonesia yang terbuat dari tepung tapioka, santan, gula, dan telur, memiliki tekstur berserat dan rasa manis gurih.",
+      "url_gambar": "https://i.ibb.co.com/7NzgwppN/bika-ambon.jpg",
+      "tag_makanan": ["Kue", "Tradisional", "Manis", "Santan"],
+      "porsi": "10-12 potong",
+      "waktu_memasak": "4 jam (termasuk fermentasi)",
+      "bahan": [
+        "200 gr tepung sagu/tapioka",
+        "200 gr gula pasir",
+        "6 butir telur bebek",
+        "300 ml santan kental, direbus dengan daun jeruk dan serai",
+        "1 sdt ragi instan",
+        "Air hangat secukupnya"
+      ],
+      "langkah_memasak": [
+        "Larutkan ragi dengan air hangat, diamkan 10 menit hingga berbusa.",
+        "Kocok telur dan gula hingga gula larut.",
+        "Masukkan tepung sagu bergantian dengan santan rebus yang sudah dingin. Aduk rata.",
+        "Masukkan larutan ragi. Aduk rata. Tutup adonan, diamkan 3-4 jam (fermentasi) hingga berbusa.",
+        "Panggang adonan dalam cetakan bika ambon (atau loyang) dengan api kecil hingga matang dan berpori-pori."
+      ]
+    },
+    {
+      "id": 19,
+      "nama": "Tahu Campur",
+      "asal_daerah": "Lamongan",
+      "deskripsi": "Hidangan berkuah kental dari kaldu daging sapi/kambing, disajikan dengan tahu goreng, lontong, tauge, selada, mie, perkedel singkong, dan bumbu petis.",
+      "url_gambar": "https://i.ibb.co.com/hJryGzLj/tahu-campur.jpg",
+      "tag_makanan": ["Daging", "Berkuah", "Petis", "Jawa Timur"],
+      "porsi": "4 orang",
+      "waktu_memasak": "1 jam 30 menit",
+      "bahan": [
+        "Daging sapi/kambing",
+        "Tahu goreng",
+        "Lontong",
+        "Mie kuning, rebus",
+        "Tauge, selada",
+        "Perkedel singkong (opsional)",
+        "Bumbu Kuah:",
+        "Bawang putih, kunyit, ketumbar, jintan, serai, daun jeruk",
+        "Bumbu Petis:",
+        "Petis udang, bawang putih goreng, cabai rawit"
+      ],
+      "langkah_memasak": [
+        "Masak daging/jeroan dengan bumbu kuah hingga menjadi kaldu yang kental dan gurih.",
+        "Siapkan bumbu petis dengan menghaluskan petis, bawang putih, dan cabai.",
+        "Tata semua bahan (lontong, mie, tauge, tahu, selada, perkedel) di mangkuk.",
+        "Tambahkan bumbu petis di atasnya.",
+        "Siram dengan kuah kaldu yang panas. Taburi bawang goreng."
+      ]
+    },
+    {
+      "id": 20,
+      "nama": "Asinan Betawi",
+      "asal_daerah": "Jakarta",
+      "deskripsi": "Sayuran dan tahu dengan kuah kacang, cuka, dan cabai yang asam, pedas, dan manis, disajikan dengan kerupuk mie kuning.",
+      "url_gambar": "https://i.ibb.co.com/Wvc5XxyY/asinan-betawi.jpg",
+      "tag_makanan": ["Sayuran", "Asam Pedas", "Saos Kacang", "Betawi"],
+      "porsi": "4 orang",
+      "waktu_memasak": "30 menit",
+      "bahan": [
+        "Sayuran (kol, tauge, timun, sawi asin)",
+        "Tahu kuning, potong dadu",
+        "Kuah:",
+        "Kacang tanah goreng, cabai rawit, cuka, gula merah, air, garam",
+        "Pelengkap:",
+        "Kerupuk mie kuning, kacang goreng"
+      ],
+      "langkah_memasak": [
+        "Siapkan sayuran dan tahu.",
+        "Haluskan kacang goreng, cabai rawit, gula merah, dan garam. Tambahkan cuka dan air. Aduk hingga rata dan kental. Saring.",
+        "Tata sayuran dan tahu di piring.",
+        "Siram dengan kuah kacang.",
+        "Sajikan dengan kerupuk mie kuning dan taburan kacang goreng."
+      ]
+    },
+    {
+      "id": 21,
+      "nama": "Tongseng Kambing",
+      "asal_daerah": "Solo",
+      "deskripsi": "Gulai kambing dengan tambahan sayuran (kubis, tomat) dan kecap manis, memiliki kuah yang lebih encer dan manis.",
+      "url_gambar": "https://i.ibb.co.com/XrPk7Yt3/tongseng-kambing.jpg",
+      "tag_makanan": ["Daging", "Pedas Manis", "Berkuah", "Kecap"],
+      "porsi": "4 orang",
+      "waktu_memasak": "1 jam 15 menit",
+      "bahan": [
+        "500 gr daging kambing/iga, potong-potong",
+        "1/4 buah kubis, potong",
+        "1 buah tomat, potong",
+        "3 sdm kecap manis",
+        "500 ml santan sedang",
+        "Bumbu Halus (sama seperti gulai, ditambah):",
+        "3 butir kemiri sangrai",
+        "Bumbu Pelengkap:",
+        "Serai, daun salam, daun jeruk, lengkuas"
+      ],
+      "langkah_memasak": [
+        "Tumis bumbu halus dan bumbu pelengkap hingga harum.",
+        "Masukkan potongan daging kambing, masak hingga berubah warna.",
+        "Tambahkan santan, kecap manis, garam, dan gula. Aduk rata.",
+        "Masukkan kubis dan tomat. Masak hingga kubis layu dan bumbu meresap. Koreksi rasa."
+      ]
+    },
+    {
+      "id": 22,
+      "nama": "Gudeg",
+      "asal_daerah": "Yogyakarta",
+      "deskripsi": "Nangka muda yang dimasak dengan santan dan gula merah dalam waktu lama (di-**areh**) hingga berwarna cokelat kemerahan dan berasa manis legit.",
+      "url_gambar": "https://i.ibb.co.com/SwgdWMpx/gudeg.jpg",
+      "tag_makanan": ["Sayuran", "Manis", "Lauk Pendamping", "Jawa"],
+      "porsi": "6-8 orang",
+      "waktu_memasak": "6 jam",
+      "bahan": [
+        "1 kg nangka muda, potong-potong",
+        "1,5 liter santan kental",
+        "200 gr gula merah, sisir",
+        "Bumbu Halus:",
+        "8 butir bawang merah",
+        "4 siung bawang putih",
+        "2 sdt ketumbar sangrai",
+        "2 cm lengkuas, memarkan",
+        "Bumbu Pelengkap:",
+        "5 lembar daun salam",
+        "4 butir telur rebus (opsional)"
+      ],
+      "langkah_memasak": [
+        "Alas panci dengan daun jati (jika ada) untuk pewarna alami.",
+        "Susun daun salam, nangka muda, telur rebus, dan bumbu halus.",
+        "Tuangkan santan dan masukkan gula merah.",
+        "Masak dengan api sangat kecil selama minimal 4-6 jam hingga kuah menyusut, nangka empuk, dan berwarna cokelat pekat. Aduk sesekali dengan hati-hati."
+      ]
+    },
+    {
+      "id": 23,
+      "nama": "Ayam Taliwang",
+      "asal_daerah": "Lombok",
+      "deskripsi": "Ayam bakar khas Lombok dengan bumbu pedas, manis, dan sedikit asam yang meresap sempurna, biasanya menggunakan ayam kampung muda.",
+      "url_gambar": "https://i.ibb.co.com/ycj3SqbB/ayam-taliwang.jpg",
+      "tag_makanan": ["Ayam", "Pedas", "Bakaran", "Lauk Utama"],
+      "porsi": "2-3 orang",
+      "waktu_memasak": "1 jam 30 menit",
+      "bahan": [
+        "1 ekor ayam kampung muda, belah tidak putus",
+        "Bumbu Halus:",
+        "100 gr cabai merah keriting",
+        "50 gr cabai rawit merah (sesuai selera)",
+        "8 butir bawang merah",
+        "4 siung bawang putih",
+        "2 buah tomat",
+        "1 sdt terasi bakar",
+        "Garam, gula, dan sedikit air asam jawa"
+      ],
+      "langkah_memasak": [
+        "Lumuri ayam dengan air jeruk nipis, diamkan.",
+        "Tumis bumbu halus hingga matang dan harum. Tambahkan air asam, garam, dan gula. Koreksi rasa.",
+        "Lumuri ayam dengan sebagian bumbu. Diamkan minimal 30 menit.",
+        "Bakar ayam di atas bara api/panggangan sambil diolesi sisa bumbu hingga matang sempurna dan bumbu mengering.",
+        "Sajikan dengan plecing kangkung."
+      ]
+    },
+    {
+      "id": 24,
+      "nama": "Klepon",
+      "asal_daerah": "Jawa",
+      "deskripsi": "Kue tradisional berbentuk bola kecil dari tepung ketan, diisi dengan gula merah cair, dan dibalur dengan parutan kelapa.",
+      "url_gambar": "https://i.ibb.co.com/zhj2M7yW/klepon.jpg",
+      "tag_makanan": ["Kue", "Manis", "Jajanan Pasar", "Gluten-Free"],
+      "porsi": "20 buah",
+      "waktu_memasak": "45 menit",
+      "bahan": [
+        "250 gr tepung ketan",
+        "50 gr tepung beras",
+        "Air perasan daun suji/pandan (untuk warna hijau)",
+        "Isian:",
+        "100 gr gula merah, sisir halus",
+        "Baluran:",
+        "100 gr kelapa parut, kukus dengan sedikit garam"
+      ],
+      "langkah_memasak": [
+        "Campurkan tepung ketan, tepung beras, dan air perasan daun suji/pandan hingga menjadi adonan yang dapat dibentuk.",
+        "Ambil sedikit adonan, pipihkan, isi dengan gula merah sisir, dan bentuk menjadi bola kecil. Pastikan gula merah tertutup rapat.",
+        "Rebus klepon dalam air mendidih hingga mengapung. Angkat dan tiriskan.",
+        "Gulingkan klepon yang masih panas di atas kelapa parut kukus hingga merata. Sajikan."
+      ]
+    },
+    {
+      "id": 25,
+      "nama": "Nasi Kuning Manado",
+      "asal_daerah": "Manado",
+      "deskripsi": "Nasi yang dimasak dengan kunyit dan santan, disajikan dengan berbagai lauk khas Manado seperti cakalang fufu, telur, dan sambal roa.",
+      "url_gambar": "https://i.ibb.co.com/9mqNMhPG/nasi-kuning.jpg",
+      "tag_makanan": ["Nasi", "Lauk Utama", "Rempah", "Sulawesi"],
+      "porsi": "4-5 orang",
+      "waktu_memasak": "1 jam 15 menit",
+      "bahan": [
+        "500 gr beras",
+        "600 ml santan",
+        "2 cm kunyit, parut dan ambil airnya",
+        "2 lembar daun salam",
+        "1 batang serai, memarkan",
+        "Garam secukupnya",
+        "Lauk Pelengkap:",
+        "Ayam suwir bumbu, Cakalang Fufu Suwir, telur dadar iris, sambal roa, bawang goreng"
+      ],
+      "langkah_memasak": [
+        "Campur beras yang sudah dicuci dengan santan, air kunyit, daun salam, serai, dan garam.",
+        "Masak dalam *rice cooker* atau diaron lalu dikukus hingga matang menjadi nasi kuning.",
+        "Sajikan nasi kuning dengan berbagai lauk pelengkap khas Manado."
+      ]
+    }
+  ]
+}
